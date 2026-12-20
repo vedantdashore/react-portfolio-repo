@@ -143,6 +143,20 @@ export const projects = [
     tags: ['Agentic AI', 'FastAPI', 'Next.js', 'PostgreSQL', 'LangGraph'],
   },
   {
+    title: 'Malware Family Classifier for the NSA',
+    org: 'Data Club · Data Analyst for the NSA',
+    category: 'AI & Data',
+    start: 'Sep 2026',
+    end: 'Dec 2026',
+    summary: 'LightGBM classifiers identifying malware families from static features in the EMBER2024 dataset.',
+    bullets: [
+      'Classified malware families from static features in the EMBER2024 dataset, building LightGBM classifiers for .NET, Win64 and Linux (ELF) files tested on future, unseen malware.',
+      'Led family selection across 1,700+ highly imbalanced malware families, setting per-file-type sample cutoffs that still covered 86–97% of malware on the official test set.',
+      'Conducted EDA across 6 file types, including 260K+ .NET training samples, analyzing label noise, class imbalance and drift, and presented results to the NSA.',
+    ],
+    tags: ['Python', 'LightGBM', 'Malware Analysis', 'EDA', 'Class Imbalance'],
+  },
+  {
     title: 'PwC Engagement',
     org: 'SIBC · Project Lead',
     category: 'Consulting & Venture',
