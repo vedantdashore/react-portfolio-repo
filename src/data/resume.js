@@ -143,6 +143,20 @@ export const projects = [
     tags: ['Agentic AI', 'FastAPI', 'Next.js', 'PostgreSQL', 'LangGraph'],
   },
   {
+    title: 'PwC Engagement',
+    org: 'SIBC · Project Lead',
+    category: 'Consulting & Venture',
+    start: 'Sep 2026',
+    end: 'Dec 2026',
+    summary: 'Co-led a 10-member team recommending AI inventory management and in-store AI clienteling.',
+    bullets: [
+      'Co-led a 10-member SIBC team for PwC, running weekly client syncs, travel-team recruiting and final deliverables.',
+      'Recommended AI-powered inventory management and in-store AI clienteling, backed by financial projections.',
+      'Guided a dashboard prototype with executive, COO, CMO, ROI and pilot-tracking views and a phased rollout plan.',
+    ],
+    tags: ['Leadership', 'Retail AI', 'Dashboards', 'Financial Modeling'],
+  },
+  {
     title: 'Harmful-Content Classifier for Meta',
     org: 'Data Club · Data Analyst for Meta',
     category: 'AI & Data',
